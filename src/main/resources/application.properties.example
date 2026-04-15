@@ -1,0 +1,4 @@
+spring.application.name=SpringShoppingCartAPI
+spring.datasource.url=
+spring.datasource.username=
+spring.datasource.password=
