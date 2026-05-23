@@ -1,5 +1,6 @@
 package com.playground.springshoppingcartapi.controller;
 
+import com.playground.springshoppingcartapi.domain.dto.CartDto;
 import com.playground.springshoppingcartapi.domain.entity.Cart;
 import com.playground.springshoppingcartapi.domain.request.CartRequest;
 import com.playground.springshoppingcartapi.exception.CartNotFoundException;
@@ -31,7 +32,7 @@ public class CartController {
     }
 
     @GetMapping("/{cartId}")
-    public ResponseEntity<Cart> getCart(@PathVariable UUID cartId) {
+    public ResponseEntity<CartDto> getCart(@PathVariable UUID cartId) {
         return ResponseEntity.ok(cartService.getCart(cartId));
     }
 
